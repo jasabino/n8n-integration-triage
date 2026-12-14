@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@n8n/workflow-sdk": "1.5.3"
+  },
+  "name": "n8n-integration-triage",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node --env-file-if-exists=.env src/export-workflows.js",
+    "test": "node --test",
+    "local:setup": "npm run build && node --env-file=.env scripts/setup-local.js",
+    "case:send": "node --env-file-if-exists=.env scripts/cases.js"
+  },
+  "private": true
+}
