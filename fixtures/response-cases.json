@@ -1,0 +1,51 @@
+[
+  {
+    "id": "C01",
+    "method": "GET",
+    "status": 200,
+    "attempt": 1
+  },
+  {
+    "id": "C02",
+    "method": "POST",
+    "status": 429,
+    "attempt": 1,
+    "retryAfterSeconds": 30,
+    "idempotencyKey": "demo-02",
+    "providerHonorsKey": true
+  },
+  {
+    "id": "C03",
+    "method": "GET",
+    "status": 503,
+    "attempt": 2
+  },
+  {
+    "id": "C04",
+    "method": "GET",
+    "status": 401,
+    "attempt": 1
+  },
+  {
+    "id": "C05",
+    "method": "POST",
+    "status": 503,
+    "attempt": 1,
+    "operation": "create_order",
+    "externalReference": "DEMO-REF-005"
+  },
+  {
+    "id": "C06",
+    "method": "GET",
+    "status": 503,
+    "attempt": 3
+  },
+  {
+    "id": "C05-FOUND",
+    "method": "POST",
+    "status": 503,
+    "attempt": 1,
+    "operation": "create_order",
+    "externalReference": "DEMO-REF-005-FOUND"
+  }
+]
